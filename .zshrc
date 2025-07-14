@@ -22,8 +22,12 @@ source $ZSH/oh-my-zsh.sh
 #pokemon-colorscripts --no-title -s -r #without fastfetch
 #pokemon-colorscripts --no-title -s -r | fastfetch -c $HOME/.config/fastfetch/config-pokemon.jsonc --logo-type file-raw --logo-height 10 --logo-width 5 --logo -
 
+# Pywal colors
+[[ -f "$HOME/.cache/wal/colors.sh" ]] && source "$HOME/.cache/wal/colors.sh"
+
+
 # fastfetch. Will be disabled if above colorscript was chosen to install
-fastfetch -c $HOME/.config/fastfetch/config.jsonc
+#fastfetch -c $HOME/.config/fastfetch/config.jsonc
 
 # Set-up icons for files/directories in terminal using lsd
 alias ls='lsd'
@@ -39,3 +43,10 @@ HISTFILE=~/.zsh_history
 HISTSIZE=10000
 SAVEHIST=10000
 setopt appendhistory
+
+## [Completion]
+## Completion scripts setup. Remove the following line to uninstall
+[[ -f /home/heystaze/.dart-cli-completion/zsh-config.zsh ]] && . /home/heystaze/.dart-cli-completion/zsh-config.zsh || true
+## [/Completion]
+
+eval "$(zoxide init zsh)"
