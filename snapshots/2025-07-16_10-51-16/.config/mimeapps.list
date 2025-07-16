@@ -1,0 +1,21 @@
+[Default Applications]
+application/x-zerosize=org.xfce.mousepad.desktop
+text/x-csrc=org.xfce.mousepad.desktop
+application/x-shellscript=org.xfce.mousepad.desktop
+application/schema+json=org.xfce.mousepad.desktop
+image/png=org.gnome.Loupe.desktop
+application/json=org.xfce.mousepad.desktop
+application/x-trash=org.xfce.mousepad.desktop
+text/plain=org.xfce.mousepad.desktop
+image/jpeg=org.gnome.Loupe.desktop
+
+[Added Associations]
+application/x-zerosize=org.xfce.mousepad.desktop;
+text/x-csrc=org.xfce.mousepad.desktop;
+application/x-shellscript=kitty-open.desktop;org.xfce.mousepad.desktop;
+application/schema+json=org.xfce.mousepad.desktop;
+image/png=org.gnome.Loupe.desktop;swappy.desktop;swayimg.desktop;
+application/json=org.xfce.mousepad.desktop;
+application/x-trash=org.xfce.mousepad.desktop;
+text/plain=org.xfce.mousepad.desktop;
+image/jpeg=org.gnome.Loupe.desktop;
