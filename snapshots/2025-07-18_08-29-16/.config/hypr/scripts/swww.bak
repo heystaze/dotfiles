@@ -1,0 +1,41 @@
+#!/bin/zsh
+
+WALLDIR="$HOME/Pictures/wallpapers"
+
+# Start swww-daemon if not already running
+pgrep -x swww-daemon > /dev/null || swww-daemon &
+
+sleep 0.5
+
+# Function to set a random wallpaper and apply pywal colors
+set_wallpaper() {
+  IMG=$(find "$WALLDIR" -type f \( -iname '*.jpg' -o -iname '*.png' \) | shuf -n 1)
+
+  # Set wallpaper
+  swww img "$IMG" \
+    --transition-type any \
+    --transition-duration 2 \
+    --transition-fps 60
+
+  # Generate pywal/wallust colors
+  wallust pywal -i "$IMG"
+
+  # Update kitty (live and persistent)
+  kitty @ set-colors --all ~/.cache/wal/colors-kitty.conf
+  ln -sf ~/.cache/wal/colors-kitty.conf ~/.config/kitty/colors.conf
+
+  # Update rofi theme
+  cat ~/.config/rofi/templates/style.css | envsubst > ~/.config/rofi/style.css
+
+  # Restart waybar
+  pkill waybar && waybar &
+}
+
+# Initial wallpaper set
+set_wallpaper
+
+# Change wallpaper every 10 minutes
+while true; do
+  sleep 600  # changed from 60 to 600 for 10 minutes
+  set_wallpaper
+done
