@@ -1,0 +1,13 @@
+.window,
+.background,
+.dialog,
+.header-bar,
+.titlebar,
+.sidebar,
+ThunarWindow,
+.nautilus-window,
+view,
+grid {
+    background-color: rgba(30, 30, 30, 0.3) !important;
+    background: transparent !important;
+}

@@ -1,0 +1,36 @@
+{
+  "height": 33,
+  "width": 1880,
+  "margin-top": 6,
+  "spacing": 3,
+
+  // Choose the order of the modules
+  "modules-left": [
+    "hyprland/workspaces"
+    // "custom/waybarthemes"
+  ],
+  "modules-center": [
+	"clock"
+],
+
+  "modules-right": [
+    // "custom/ml4w-welcome",
+    // "mpd",
+    // "idle_inhibitor",
+    "group/hardware",
+    // "cpu",
+    // "memory",
+    // "temperature",
+    "pulseaudio",
+    "backlight",
+    // "keyboard-state",
+    // "sway/language",
+    "network",
+    "battery"
+//	"custom/tlp-profile"
+    // "tray"
+  ],
+
+  // External module configuration
+  "include": "~/.config/waybar/modules.jsonc"
+}

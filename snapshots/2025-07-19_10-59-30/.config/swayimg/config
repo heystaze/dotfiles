@@ -1,0 +1,30 @@
+# Enable mouse
+mouse_navigation = true
+mouse_scroll_zoom = true
+
+# Basic keys
+bind = q:quit
+bind = right:next
+bind = left:prev
+bind = f:fullscreen
+bind = r:rotate
+bind = m:mirror
+bind = z:zoom_fit
+bind = Escape:quit
+
+# Zoom
+bind = +:zoom_in
+bind = -:zoom_out
+
+# Move image
+bind = h:move_left
+bind = l:move_right
+bind = j:move_down
+bind = k:move_up
+
+bind = Up:move_up
+bind = Down:move_down
+bind = Left:prev
+bind = Right:next
+
+
