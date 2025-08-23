@@ -1,0 +1,8 @@
+System Information:
+==================
+Hostname: 
+Kernel: 6.15.7-arch1-1
+OS: Arch Linux
+Architecture: x86_64
+Backup created: Sun Jul 20 04:55:31 PM IST 2025
+Script version: Enhanced with config file support
